@@ -1,0 +1,31 @@
+[
+    {
+        "type": "contest",
+        "name": "Etapa Județeană",
+        "date": "2027-01-30",
+        "date_end": ""
+    },
+    {
+        "type": "contest",
+        "name": "Etapa Națională",
+        "date": "2027-03-12",
+        "date_end": "2027-03-14",
+        "other": "București"
+    },
+    {
+        "type": "contest",
+        "name": "APLO",
+        "hide_date": true,
+        "date": "2027-03-31",
+        "other": "martie-aprilie 2027"
+    },
+    {
+        "type": "contest",
+        "name": "IOL",
+        "date": "2027-07-21",
+        "date_end": "2027-07-28",
+        "other": "Bangkok, Thailanda"
+    }
+
+
+]
