@@ -35,6 +35,6 @@ Pot participa toți elevii înmatriculați la unități de învățământ din R
 
 ## Regulament
 
-Pentru mai multe informații, puteți consulta *Regulamentul specific privind organizarea și desfășurarea Olimpiadei de Lingvistică „Solomon Marcus”*. **Ultima actualizare: 02.02.2026.**
+Pentru mai multe informații, puteți consulta *Regulamentul specific privind organizarea și desfășurarea Olimpiadei de Lingvistică „Solomon Marcus”*. **Ultima actualizare: 18.12.2026.**
 
 {{pdfviewer(data="/regulament-2027.pdf")}}
